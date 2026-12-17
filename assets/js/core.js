@@ -50,7 +50,7 @@
       err_req: "Completa nombre, correo y detalles del envío.",
       err_email: "Introduce un correo electrónico válido.",
       err_rgpd: "Debes aceptar la Política de Privacidad.",
-      ok_msg: "Validado correctamente. Abriendo cliente de correo hacia contaco@sampefw.com..."
+      ok_msg: "Validado correctamente. Abriendo cliente de correo hacia santiago@sampefw.com..."
     },
     en: {
       p1_tab: "1 · Kinetic Editorial",
@@ -99,7 +99,7 @@
       err_req: "Please fill in name, email and shipment details.",
       err_email: "Please enter a valid email address.",
       err_rgpd: "Please accept the Privacy Policy.",
-      ok_msg: "Validated! Opening your email client to contaco@sampefw.com..."
+      ok_msg: "Validated! Opening your email client to santiago@sampefw.com..."
     },
     it: {
       p1_tab: "1 · Editoriale Cinetico",
@@ -148,7 +148,7 @@
       err_req: "Compila nome, email e dettagli della spedizione.",
       err_email: "Inserisci un indirizzo email valido.",
       err_rgpd: "Devi accettare la Privacy Policy prima di inviare.",
-      ok_msg: "Convalidato! Apertura del client email verso contaco@sampefw.com..."
+      ok_msg: "Convalidato! Apertura del client email verso santiago@sampefw.com..."
     },
     fr: {
       p1_tab: "1 · Éditorial Cinétique",
@@ -197,7 +197,7 @@
       err_req: "Veuillez renseigner votre nom, e-mail et les détails de l’envoi.",
       err_email: "Veuillez saisir une adresse e-mail valide.",
       err_rgpd: "Veuillez accepter la Politique de Confidentialité.",
-      ok_msg: "Validé ! Ouverture de votre messagerie vers contaco@sampefw.com..."
+      ok_msg: "Validé ! Ouverture de votre messagerie vers santiago@sampefw.com..."
     }
   };
 
@@ -266,7 +266,7 @@
           fb.textContent = d.err_rgpd; fb.classList.add("is-error"); return;
         }
         fb.textContent = d.ok_msg; fb.classList.add("is-success");
-        window.location.href = `mailto:contaco@sampefw.com?subject=${encodeURIComponent(
+        window.location.href = `mailto:santiago@sampefw.com?subject=${encodeURIComponent(
           "[Web] " + (route || "Consulta") + " - " + name
         )}&body=${encodeURIComponent(msg + "\n\nEmail: " + email)}`;
       });
