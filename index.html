@@ -466,27 +466,67 @@
         display: block;
       }
 
-      /* Typographic Manifesto */
+      /* Typographic Manifesto + Interactive Expandable Viewer */
       .p4-manifesto {
         padding: 96px 0;
         border-top: 1px solid var(--line);
       }
       .manifesto-text {
         font-size: clamp(2rem, 4.2vw, 3.8rem);
-        line-height: 1.18;
+        line-height: 1.22;
         font-weight: 300;
         letter-spacing: -0.02em;
         margin: 0;
       }
-      .inline-thumb {
+      .inline-thumb-btn {
         display: inline-block;
-        width: 1.45em;
-        height: 0.95em;
+        padding: 0;
+        border: 2px solid transparent;
+        background: transparent;
+        border-radius: 10px;
+        vertical-align: middle;
+        margin: 0 8px;
+        cursor: pointer;
+        transition: transform 0.25s ease, border-color 0.25s ease;
+      }
+      .inline-thumb-btn:hover,
+      .inline-thumb-btn.is-active {
+        transform: scale(1.12);
+        border-color: var(--red);
+      }
+      .inline-thumb {
+        display: block;
+        width: 2.1em;
+        height: 1.25em;
         object-fit: cover;
         border-radius: 8px;
-        vertical-align: middle;
-        margin: 0 6px;
+      }
+      .manifesto-stage {
+        margin-top: 36px;
+        display: grid;
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: 32px;
+        align-items: center;
+        background: #fff;
         border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 20px;
+      }
+      .manifesto-stage img {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+        border-radius: 12px;
+      }
+      .manifesto-stage__cap h3 {
+        margin: 0 0 10px;
+        font-size: 24px;
+        font-weight: 600;
+      }
+      .manifesto-stage__cap p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 15px;
       }
 
       /* Inverted Navy Closing Band */
@@ -562,7 +602,8 @@
           height: 46px;
         }
         .stagger-grid,
-        .p4-contact-grid {
+        .p4-contact-grid,
+        .manifesto-stage {
           grid-template-columns: 1fr;
           gap: 24px;
         }
@@ -830,35 +871,81 @@
       <section class="p4-manifesto" id="empresa">
         <div class="wrap">
           <p class="manifesto-text">
-            Desde Alicante
-            <img
-              class="inline-thumb"
-              src="assets/img/sampe-oficina.webp"
-              alt="Oficina en Alicante"
-              width="1152"
-              height="864"
-              loading="lazy"
-            />
-            conectamos puertos
-            <img
-              class="inline-thumb"
-              src="assets/img/sampe-terminal.webp"
-              alt="Terminal marítima de día"
-              width="1152"
-              height="864"
-              loading="lazy"
-            />
-            y rutas globales
-            <img
-              class="inline-thumb"
-              src="assets/img/stock-puerto.webp"
-              alt="Grúas portuarias"
-              width="897"
-              height="675"
-              loading="lazy"
-            />
-            con precisión.
+            <span data-i18n="man_1">Desde Alicante</span>
+            <button
+              type="button"
+              class="inline-thumb-btn is-active"
+              data-stage-src="assets/img/alicante-vista.webp"
+              data-stage-title-key="man_t1"
+              data-stage-desc-key="man_d1"
+              aria-label="Ver foto ampliada de Alicante"
+            >
+              <img
+                class="inline-thumb"
+                src="assets/img/alicante-vista.webp"
+                alt="Vista de Alicante y el Castillo de Santa Bárbara"
+                width="1152"
+                height="864"
+                loading="lazy"
+              />
+            </button>
+            <span data-i18n="man_2">conectamos puertos</span>
+            <button
+              type="button"
+              class="inline-thumb-btn"
+              data-stage-src="assets/img/sampe-terminal.webp"
+              data-stage-title-key="man_t2"
+              data-stage-desc-key="man_d2"
+              aria-label="Ver foto ampliada del Puerto de Alicante"
+            >
+              <img
+                class="inline-thumb"
+                src="assets/img/sampe-terminal.webp"
+                alt="Puerto de Alicante"
+                width="1152"
+                height="864"
+                loading="lazy"
+              />
+            </button>
+            <span data-i18n="man_3">y rutas globales</span>
+            <button
+              type="button"
+              class="inline-thumb-btn"
+              data-stage-src="assets/img/sampe-buque-dia.webp"
+              data-stage-title-key="man_t3"
+              data-stage-desc-key="man_d3"
+              aria-label="Ver foto ampliada de rutas marítimas globales"
+            >
+              <img
+                class="inline-thumb"
+                src="assets/img/sampe-buque-dia.webp"
+                alt="Rutas marítimas globales"
+                width="1344"
+                height="756"
+                loading="lazy"
+              />
+            </button>
+            <span data-i18n="man_4">con precisión.</span>
           </p>
+
+          <div class="manifesto-stage" id="manifestoStage">
+            <img
+              id="manifestoPreviewImg"
+              src="assets/img/alicante-vista.webp"
+              alt="Alicante y Castillo de Santa Bárbara"
+              width="1152"
+              height="864"
+            />
+            <div class="manifesto-stage__cap">
+              <h3 id="manifestoPreviewTitle" data-i18n="man_t1">
+                Alicante · Nuestra sede en C/ Belando, 26
+              </h3>
+              <p id="manifestoPreviewDesc" data-i18n="man_d1">
+                Más de 10 años coordinando operaciones de importación y exportación desde el corazón
+                de Alicante hacia todo el mundo.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -1023,6 +1110,30 @@
             });
           });
         }
+
+        const mImg = document.getElementById("manifestoPreviewImg");
+        const mTitle = document.getElementById("manifestoPreviewTitle");
+        const mDesc = document.getElementById("manifestoPreviewDesc");
+        const stageBtns = document.querySelectorAll(".inline-thumb-btn");
+        function activateStage(btn) {
+          stageBtns.forEach((b) => b.classList.remove("is-active"));
+          btn.classList.add("is-active");
+          if (mImg) mImg.src = btn.dataset.stageSrc;
+          if (mTitle && window.SAMPE_I18N) {
+            const lang = document.documentElement.lang || "es";
+            const dict = window.SAMPE_I18N[lang] || window.SAMPE_I18N.es;
+            mTitle.textContent = dict[btn.dataset.stageTitleKey] || "";
+            mTitle.dataset.i18n = btn.dataset.stageTitleKey;
+            if (mDesc) {
+              mDesc.textContent = dict[btn.dataset.stageDescKey] || "";
+              mDesc.dataset.i18n = btn.dataset.stageDescKey;
+            }
+          }
+        }
+        stageBtns.forEach((btn) => {
+          btn.addEventListener("mouseenter", () => activateStage(btn));
+          btn.addEventListener("click", () => activateStage(btn));
+        });
       })();
     </script>
   </body>
