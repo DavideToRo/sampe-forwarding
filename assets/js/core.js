@@ -40,6 +40,16 @@
       srv_04_desc:
         "Gestión integral de DUA, documentación de importación/exportación y seguimiento en tiempo real.",
       about_title: "Precisión operativa desde Alicante para todo el mundo.",
+      man_1: "Desde Alicante",
+      man_2: "conectamos puertos",
+      man_3: "y rutas globales",
+      man_4: "con precisión.",
+      man_t1: "Alicante · Nuestra sede en C/ Belando, 26",
+      man_d1: "Más de 10 años coordinando operaciones de importación y exportación desde el corazón de Alicante hacia todo el mundo.",
+      man_t2: "Puerto de Alicante · Operativa portuaria",
+      man_d2: "Coordinación directa en muelles de carga, despachos aduaneros y grupaje o contenedor completo.",
+      man_t3: "Rutas globales · Mar, Aire y Tierra",
+      man_d3: "Conexiones internacionales optimizadas en costes y tiempos con seguimiento continuo.",
       contact_title: "Hablemos de su próximo embarque.",
       form_name: "Nombre y empresa *",
       form_email: "Correo electrónico *",
@@ -89,6 +99,16 @@
       srv_04_desc:
         "Complete customs documentation, clearance management and continuous real-time shipment tracking.",
       about_title: "Operational precision from Alicante to every port.",
+      man_1: "From Alicante",
+      man_2: "we connect ports",
+      man_3: "and global routes",
+      man_4: "with precision.",
+      man_t1: "Alicante · Headquarters at C/ Belando, 26",
+      man_d1: "Over 10 years coordinating import and export operations from the heart of Alicante to worldwide destinations.",
+      man_t2: "Port of Alicante · Terminal operations",
+      man_d2: "Direct quayside coordination, customs clearance and full or consolidated container loads.",
+      man_t3: "Global routes · Sea, Air & Road",
+      man_d3: "International shipping lanes optimized for cost and transit times with continuous tracking.",
       contact_title: "Let’s plan your next shipment.",
       form_name: "Name & company *",
       form_email: "Email address *",
@@ -138,6 +158,16 @@
       srv_04_desc:
         "Gestione completa della documentazione doganale, pratiche import/export e tracciamento continuo.",
       about_title: "Precisione operativa da Alicante verso il mondo.",
+      man_1: "Da Alicante",
+      man_2: "colleghiamo porti",
+      man_3: "e rotte globali",
+      man_4: "con precisione.",
+      man_t1: "Alicante · Sede in C/ Belando, 26",
+      man_d1: "Oltre 10 anni di esperienza nel coordinamento di import ed export dal cuore di Alicante verso tutto il mondo.",
+      man_t2: "Porto di Alicante · Operatività portuale",
+      man_d2: "Coordinamento diretto in banchina, sdoganamento e spedizioni FCL o groupage.",
+      man_t3: "Rotte globali · Mare, Aria e Strada",
+      man_d3: "Connessioni internazionali ottimizzate per costi e tempi con tracciamento continuo.",
       contact_title: "Parliamo della tua prossima spedizione.",
       form_name: "Nome e azienda *",
       form_email: "Indirizzo email *",
@@ -187,6 +217,16 @@
       srv_04_desc:
         "Gestion intégrale des formalités douanières import/export et suivi continu en temps réel.",
       about_title: "Précision opérationnelle depuis Alicante vers le monde entier.",
+      man_1: "Depuis Alicante",
+      man_2: "nous relions ports",
+      man_3: "et routes mondiales",
+      man_4: "avec précision.",
+      man_t1: "Alicante · Siège au C/ Belando, 26",
+      man_d1: "Plus de 10 ans d'expérience dans la coordination d'opérations import-export depuis Alicante vers le monde entier.",
+      man_t2: "Port d'Alicante · Opérations portuaires",
+      man_d2: "Coordination directe à quai, dédouanement et expéditions FCL ou groupage.",
+      man_t3: "Routes mondiales · Mer, Air et Route",
+      man_d3: "Liaisons internationales optimisées en coûts et délais avec suivi continu.",
       contact_title: "Parlons de votre prochaine expédition.",
       form_name: "Nom et entreprise *",
       form_email: "Adresse e-mail *",
@@ -200,6 +240,8 @@
       ok_msg: "Validé ! Ouverture de votre messagerie vers santiago@sampefw.com..."
     }
   };
+
+  window.SAMPE_I18N = I18N;
 
   function getLang() {
     try {
