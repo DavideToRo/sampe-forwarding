@@ -97,6 +97,46 @@
         ]
       }
     </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Qué documentación necesito para importar o exportar desde España?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Por lo general basta con la factura comercial, el packing list (lista de contenido con pesos y bultos) y estar dado de alta con número EORI. Según el producto o país, le indicamos si hace falta certificado de origen o algún documento específico."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuándo conviene elegir grupaje (LCL) o contenedor completo (FCL)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Si envía palets sueltos o un volumen pequeño, el grupaje (LCL) permite compartir contenedor y pagar solo por el espacio ocupado. A partir de unos 12–15 m³ o cuando se busca exclusividad y mayor rapidez, suele compensar un contenedor completo (FCL)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Gestionáis también el despacho de aduanas (DUA)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Tramitamos los despachos de importación y exportación (DUA), revisamos la clasificación arancelaria y coordinamos la inspección si la aduana la requiere para evitar retenciones."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Con cuánta antelación es recomendable pedir cotización?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "En envíos aéreos o por carretera en Europa suele bastar con unos días de margen. Para transporte marítimo internacional recomendamos contactarnos entre 1 y 2 semanas antes de la fecha prevista de carga."
+            }
+          }
+        ]
+      }
+    </script>
 
     <style>
       :root {
@@ -145,7 +185,7 @@
       }
       .left-rail__track {
         width: 2px;
-        height: 140px;
+        height: 110px;
         background: var(--line);
         position: relative;
         overflow: hidden;
@@ -157,6 +197,48 @@
         width: 100%;
         height: 0%;
         background: var(--red);
+      }
+      .rail-nav {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        align-items: center;
+      }
+      .rail-dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 999px;
+        border: 1.5px solid var(--muted);
+        background: transparent;
+        display: block;
+        position: relative;
+        transition: transform 0.2s, background-color 0.2s, border-color 0.2s;
+      }
+      .rail-dot:hover,
+      .rail-dot.is-active {
+        background: var(--red);
+        border-color: var(--red);
+        transform: scale(1.3);
+      }
+      .rail-dot::after {
+        content: attr(data-label);
+        position: absolute;
+        left: 22px;
+        top: 50%;
+        transform: translateY(-50%);
+        background: var(--navy);
+        color: #fff;
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 11px;
+        white-space: nowrap;
+        padding: 4px 8px;
+        border-radius: 4px;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.15s;
+      }
+      .rail-dot:hover::after {
+        opacity: 1;
       }
 
       /* Context-aware Custom Cursor (desktop) */
@@ -622,6 +704,73 @@
         margin-left: 16px;
       }
 
+      /* FAQ section */
+      .p4-faq {
+        padding: 84px 0;
+        border-top: 1px solid var(--line);
+      }
+
+      /* Persistent Floating "¿Hablamos?" Widget (Doko Studio inspired, solid surface, zero blur) */
+      .talk-fab-wrap {
+        position: fixed;
+        right: 22px;
+        bottom: 22px;
+        z-index: 950;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 10px;
+      }
+      .talk-menu {
+        display: none;
+        flex-direction: column;
+        gap: 8px;
+        background: #ffffff;
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 10px;
+        box-shadow: 0 14px 32px rgba(13, 27, 62, 0.18);
+        min-width: 205px;
+      }
+      .talk-menu.is-open {
+        display: flex;
+      }
+      .talk-menu a {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 12px;
+        border-radius: 9px;
+        text-decoration: none;
+        color: var(--navy);
+        font-size: 14px;
+        font-weight: 600;
+        background: #f8f9fb;
+      }
+      .talk-menu a:hover {
+        background: var(--navy);
+        color: #fff;
+      }
+      .talk-fab {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 12px 20px;
+        border-radius: 999px;
+        background: var(--red);
+        color: #ffffff;
+        border: 0;
+        font-size: 14px;
+        font-weight: 700;
+        cursor: pointer;
+        box-shadow: 0 10px 26px rgba(209, 59, 32, 0.34);
+        transition: transform 0.2s, background-color 0.2s;
+      }
+      .talk-fab:hover {
+        background: var(--navy);
+        transform: translateY(-2px);
+      }
+
       @media (max-width: 960px) {
         body {
           padding-left: 0;
@@ -674,8 +823,16 @@
   <body>
     <div class="sm-cursor" id="smCursor" aria-hidden="true"></div>
 
-    <aside class="left-rail" aria-hidden="true">
+    <aside class="left-rail" aria-label="Carta de navegación">
       <span class="left-rail__tag">SAMPE FORWARDING · ALICANTE</span>
+      <nav class="rail-nav" aria-label="Secciones">
+        <a href="#top" class="rail-dot is-active" data-rail="top" data-label="Inicio" aria-label="Inicio"></a>
+        <a href="#servicios" class="rail-dot" data-rail="servicios" data-label="Servicios" aria-label="Servicios"></a>
+        <a href="#especialidades" class="rail-dot" data-rail="especialidades" data-label="Especialidades" aria-label="Especialidades"></a>
+        <a href="#empresa" class="rail-dot" data-rail="empresa" data-label="Alicante" aria-label="Alicante"></a>
+        <a href="#faq" class="rail-dot" data-rail="faq" data-label="FAQ" aria-label="Preguntas frecuentes"></a>
+        <a href="#contacto" class="rail-dot" data-rail="contacto" data-label="Contacto" aria-label="Contacto"></a>
+      </nav>
       <div class="left-rail__track"><div class="left-rail__fill" id="railFill"></div></div>
     </aside>
 
@@ -871,7 +1028,7 @@
         </div>
       </section>
 
-      <section class="p4-sectors">
+      <section class="p4-sectors" id="especialidades">
         <div class="wrap">
           <h2
             style="font-size: clamp(2rem, 4vw, 3.4rem); font-weight: 300; margin: 0"
@@ -1012,6 +1169,59 @@
         </div>
       </section>
 
+      <section class="p4-faq" id="faq">
+        <div class="wrap">
+          <span
+            style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--red)"
+            data-i18n="faq_eyebrow"
+          >
+            PREGUNTAS FRECUENTES
+          </span>
+          <h2
+            style="font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 300; margin: 10px 0 32px"
+            data-i18n="faq_title"
+          >
+            Dudas habituales antes de enviar.
+          </h2>
+          <div class="acc-item is-open">
+            <button type="button" class="acc-trigger">
+              <span data-i18n="faq_q1">¿Qué documentación necesito para importar o exportar desde España?</span>
+              <span class="acc-plus">+</span>
+            </button>
+            <div class="acc-panel" data-i18n="faq_a1">
+              Por lo general basta con la factura comercial, el packing list (lista de contenido con pesos y bultos) y estar dado de alta con número EORI. Según el producto o país, te indicamos si hace falta certificado de origen o algún documento específico antes de embarcar.
+            </div>
+          </div>
+          <div class="acc-item">
+            <button type="button" class="acc-trigger">
+              <span data-i18n="faq_q2">¿Cuándo conviene elegir grupaje (LCL) o contenedor completo (FCL)?</span>
+              <span class="acc-plus">+</span>
+            </button>
+            <div class="acc-panel" data-i18n="faq_a2">
+              Si envías palets sueltos o un volumen pequeño, el grupaje (LCL) te permite compartir contenedor y pagar solo por el espacio ocupado. A partir de unos 12–15 m³ o si necesitas exclusividad y mayor rapidez en destino, suele compensar un contenedor completo (FCL).
+            </div>
+          </div>
+          <div class="acc-item">
+            <button type="button" class="acc-trigger">
+              <span data-i18n="faq_q3">¿Gestionáis también el despacho de aduanas (DUA)?</span>
+              <span class="acc-plus">+</span>
+            </button>
+            <div class="acc-panel" data-i18n="faq_a3">
+              Sí. Tramitamos los despachos de importación y exportación (DUA), revisamos la clasificación arancelaria y coordinamos la inspección si la aduana la requiere para evitar retenciones en puerto o aeropuerto.
+            </div>
+          </div>
+          <div class="acc-item">
+            <button type="button" class="acc-trigger">
+              <span data-i18n="faq_q4">¿Con cuánta antelación es recomendable pedir cotización?</span>
+              <span class="acc-plus">+</span>
+            </button>
+            <div class="acc-panel" data-i18n="faq_a4">
+              En envíos aéreos o por carretera en Europa suele bastar con unos días de margen. Para transporte marítimo internacional recomendamos contactarnos entre 1 y 2 semanas antes de la fecha prevista de carga para asegurar espacio y tarifa.
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section class="p4-dark-close" id="contacto">
         <div class="wrap">
           <div class="p4-contact-grid">
@@ -1108,6 +1318,29 @@
       </section>
     </main>
 
+    <div class="talk-fab-wrap">
+      <div class="talk-menu" id="talkMenu" role="menu">
+        <a
+          href="https://wa.me/34683499704"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-i18n="cta_wa"
+        >
+          WhatsApp directo
+        </a>
+        <a href="#contacto" id="talkToForm" data-i18n="fab_form">Pedir presupuesto</a>
+      </div>
+      <button
+        type="button"
+        class="talk-fab"
+        id="talkFab"
+        aria-expanded="false"
+        aria-controls="talkMenu"
+      >
+        <span data-i18n="fab_label">¿Hablamos?</span>
+      </button>
+    </div>
+
     <script src="assets/js/core.js" defer></script>
     <script>
       (function () {
@@ -1197,6 +1430,50 @@
           btn.addEventListener("mouseenter", () => activateStage(btn));
           btn.addEventListener("click", () => activateStage(btn));
         });
+
+        // Navigation chart dots (TheBookSailor inspired)
+        const railDots = document.querySelectorAll(".rail-dot");
+        const sections = ["top", "servicios", "especialidades", "empresa", "faq", "contacto"]
+          .map((id) => document.getElementById(id))
+          .filter(Boolean);
+        if ("IntersectionObserver" in window && railDots.length && sections.length) {
+          const secObs = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  railDots.forEach((d) =>
+                    d.classList.toggle("is-active", d.dataset.rail === entry.target.id)
+                  );
+                }
+              });
+            },
+            { rootMargin: "-40% 0px -45% 0px" }
+          );
+          sections.forEach((s) => secObs.observe(s));
+        }
+
+        // Persistent "¿Hablamos?" widget
+        const talkFab = document.getElementById("talkFab");
+        const talkMenu = document.getElementById("talkMenu");
+        const talkToForm = document.getElementById("talkToForm");
+        if (talkFab && talkMenu) {
+          talkFab.addEventListener("click", () => {
+            const open = talkMenu.classList.toggle("is-open");
+            talkFab.setAttribute("aria-expanded", open ? "true" : "false");
+          });
+          if (talkToForm) {
+            talkToForm.addEventListener("click", () => {
+              talkMenu.classList.remove("is-open");
+              talkFab.setAttribute("aria-expanded", "false");
+            });
+          }
+          document.addEventListener("click", (e) => {
+            if (!e.target.closest(".talk-fab-wrap")) {
+              talkMenu.classList.remove("is-open");
+              talkFab.setAttribute("aria-expanded", "false");
+            }
+          });
+        }
       })();
     </script>
   </body>
