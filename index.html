@@ -420,6 +420,37 @@
         font-size: 15px;
       }
 
+      /* Sector links */
+      .p4-sectors {
+        padding: 72px 0;
+        border-top: 1px solid var(--line);
+      }
+      .sector-links {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+        margin-top: 28px;
+      }
+      .sector-link {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        padding: 22px 24px;
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        text-decoration: none;
+        color: var(--navy);
+        font-size: 18px;
+        font-weight: 600;
+        transition: border-color 0.2s, transform 0.2s;
+      }
+      .sector-link:hover {
+        border-color: var(--red);
+        transform: translateY(-3px);
+      }
+
       /* Accordion */
       .p4-accordion {
         padding: 72px 0;
@@ -604,6 +635,9 @@
         }
         .p4-header img {
           height: 46px;
+        }
+        .sector-links {
+          grid-template-columns: 1fr;
         }
         .stagger-grid,
         .p4-contact-grid,
@@ -833,6 +867,31 @@
                 </p>
               </a>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="p4-sectors">
+        <div class="wrap">
+          <h2
+            style="font-size: clamp(2rem, 4vw, 3.4rem); font-weight: 300; margin: 0"
+            data-i18n="sec_title"
+          >
+            Especialidades
+          </h2>
+          <p style="color: var(--muted); margin: 12px 0 0" data-i18n="sec_intro">
+            Tres tipos de operación que gestionamos a menudo desde Alicante.
+          </p>
+          <div class="sector-links">
+            <a class="sector-link" href="exportacion-calzado-elche.html">
+              <span data-i18n="sec_1">Exportación de calzado</span><span aria-hidden="true">→</span>
+            </a>
+            <a class="sector-link" href="exportacion-juguetes-ibi.html">
+              <span data-i18n="sec_2">Exportación de juguetes</span><span aria-hidden="true">→</span>
+            </a>
+            <a class="sector-link" href="importacion-mercancias-asia.html">
+              <span data-i18n="sec_3">Importación desde Asia</span><span aria-hidden="true">→</span>
+            </a>
           </div>
         </div>
       </section>
