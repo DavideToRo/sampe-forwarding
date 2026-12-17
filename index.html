@@ -1,0 +1,1029 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sampe Forwarding SL | Transitaria internacional en Alicante</title>
+    <meta
+      name="description"
+      content="Empresa transitaria en Alicante con más de 10 años de experiencia en importación y exportación global: transporte marítimo, aéreo, terrestre, despacho de aduanas y almacenaje."
+    />
+    <link rel="canonical" href="https://sampeforwarding.com/" />
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:site_name" content="Sampe Forwarding SL" />
+    <meta property="og:url" content="https://sampeforwarding.com/" />
+    <meta
+      property="og:title"
+      content="Sampe Forwarding SL | Transitaria internacional en Alicante"
+    />
+    <meta
+      property="og:description"
+      content="Transporte marítimo, aéreo y terrestre, despacho de aduanas, consolidación de cargas y seguimiento en tiempo real desde Alicante."
+    />
+    <meta
+      property="og:image"
+      content="https://sampeforwarding.com/assets/img/og-sampe-forwarding.jpg"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Sampe Forwarding SL | Transitaria internacional en Alicante"
+    />
+    <meta
+      name="twitter:description"
+      content="Soluciones logísticas integrales y personalizadas en importación y exportación global."
+    />
+    <meta
+      name="twitter:image"
+      content="https://sampeforwarding.com/assets/img/og-sampe-forwarding.jpg"
+    />
+
+    <!-- Favicons -->
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#0d1b3e" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/base.css" />
+
+    <!-- Structured Data JSON-LD -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Sampe Forwarding SL",
+        "taxID": "B70691290",
+        "url": "https://sampeforwarding.com/",
+        "logo": "https://sampeforwarding.com/assets/img/logo-sampe.webp",
+        "image": "https://sampeforwarding.com/assets/img/og-sampe-forwarding.jpg",
+        "telephone": "+34 965 365 300",
+        "email": "contaco@sampefw.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Calle Belando, 26, Entlo. Izq.",
+          "addressLocality": "Alicante",
+          "postalCode": "03004",
+          "addressCountry": "ES"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+            "opens": "08:00",
+            "closes": "17:30"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Friday"],
+            "opens": "08:00",
+            "closes": "14:00"
+          }
+        ]
+      }
+    </script>
+
+    <style>
+      :root {
+        --bg: #f8f9fb;
+        --surface: #ffffff;
+        --navy: #0d1b3e;
+        --muted: #52607a;
+        --red: #d13b20;
+        --line: rgba(13, 27, 62, 0.12);
+      }
+      body {
+        background: var(--bg);
+        color: var(--navy);
+        font-family: "Plus Jakarta Sans", sans-serif;
+        padding-left: 48px;
+      }
+      .wrap {
+        max-width: 1320px;
+        margin: 0 auto;
+        padding: 0 36px;
+      }
+
+      /* Left Fixed Rail + Live Scroll Progress Line */
+      .left-rail {
+        position: fixed;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        width: 48px;
+        z-index: 60;
+        border-right: 1px solid var(--line);
+        background: var(--bg);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        padding: 24px 0;
+      }
+      .left-rail__tag {
+        writing-mode: vertical-rl;
+        transform: rotate(180deg);
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 10px;
+        letter-spacing: 0.14em;
+        color: var(--muted);
+      }
+      .left-rail__track {
+        width: 2px;
+        height: 140px;
+        background: var(--line);
+        position: relative;
+        overflow: hidden;
+      }
+      .left-rail__fill {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 0%;
+        background: var(--red);
+      }
+
+      /* Context-aware Custom Cursor (desktop) */
+      .sm-cursor {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 14px;
+        height: 14px;
+        border-radius: 999px;
+        background: var(--navy);
+        pointer-events: none;
+        z-index: 1300;
+        opacity: 0;
+        transform: translate3d(-50%, -50%, 0);
+        transition: width 0.2s, height 0.2s, background-color 0.2s, opacity 0.2s;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        font-size: 14px;
+        font-weight: 700;
+      }
+      .sm-cursor.is-card {
+        width: 52px;
+        height: 52px;
+        background: var(--red);
+      }
+      .sm-cursor.is-dark {
+        background: #fff;
+        color: var(--navy);
+      }
+
+      /* Header */
+      .p4-header {
+        border-bottom: 1px solid var(--line);
+        background: var(--bg);
+        position: sticky;
+        top: 0;
+        z-index: 50;
+      }
+      .p4-header__in {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 12px 0;
+        gap: 18px;
+      }
+      .p4-header img {
+        height: 62px;
+        width: auto;
+      }
+      .p4-nav {
+        display: flex;
+        gap: 28px;
+        font-size: 14px;
+        font-weight: 500;
+      }
+      .p4-nav a {
+        color: var(--navy);
+        text-decoration: none;
+      }
+      .p4-nav a:hover {
+        color: var(--red);
+      }
+      .p4-tools {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .lang-switch--light {
+        display: inline-flex;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        overflow: hidden;
+        background: #fff;
+      }
+      .lang-switch--light .lang-btn {
+        color: var(--navy);
+        padding: 6px 10px;
+        font-size: 11px;
+      }
+      .lang-switch--light .lang-btn[aria-pressed="true"] {
+        background: var(--navy);
+        color: #fff;
+      }
+      .pill-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 12px 24px;
+        border-radius: 999px;
+        background: var(--navy);
+        color: #fff;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 600;
+        border: 0;
+        cursor: pointer;
+        transition: background-color 0.22s, transform 0.22s;
+      }
+      .pill-btn:hover {
+        background: var(--red);
+        transform: translateY(-2px);
+      }
+      .pill-btn--outline {
+        background: transparent;
+        color: var(--navy);
+        border: 1px solid var(--line);
+      }
+      .pill-btn--outline:hover {
+        background: var(--navy);
+        color: #fff;
+      }
+      .nav-toggle {
+        display: none;
+        background: #fff;
+        border: 1px solid var(--line);
+        padding: 8px 14px;
+        border-radius: 999px;
+        cursor: pointer;
+        font-size: 13px;
+        font-weight: 600;
+      }
+
+      /* Light Studio Meta Hero + Subtle Visible Watermark Logo */
+      .p4-hero {
+        position: relative;
+        padding: 76px 0 48px;
+        overflow: hidden;
+      }
+      .p4-watermark {
+        position: absolute;
+        right: 3%;
+        top: 22px;
+        width: 500px;
+        max-width: 78%;
+        opacity: 0.13;
+        filter: contrast(1.06);
+        pointer-events: none;
+        user-select: none;
+      }
+      .p4-hero__title {
+        position: relative;
+        z-index: 2;
+        font-size: clamp(2.8rem, 6vw, 5.4rem);
+        line-height: 1.02;
+        letter-spacing: -0.03em;
+        margin: 18px 0 28px;
+        max-width: 16ch;
+        font-weight: 300;
+      }
+      .p4-hero__title strong {
+        font-weight: 700;
+        display: block;
+      }
+      .p4-hero__sub {
+        position: relative;
+        z-index: 2;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        gap: 28px;
+        flex-wrap: wrap;
+      }
+      .p4-hero__lead {
+        margin: 0;
+        max-width: 52ch;
+        color: var(--muted);
+        font-size: 17px;
+        font-weight: 400;
+      }
+
+      .fullbleed-stage {
+        margin-top: 48px;
+        border-radius: 18px;
+        overflow: hidden;
+        border: 1px solid var(--line);
+        position: relative;
+      }
+      .fullbleed-stage img {
+        width: 100%;
+        aspect-ratio: 16 / 7;
+        object-fit: cover;
+        will-change: transform;
+        transition: transform 0.2s linear;
+      }
+      .fullbleed-badge {
+        position: absolute;
+        left: 24px;
+        bottom: 24px;
+        background: #fff;
+        color: var(--navy);
+        padding: 10px 18px;
+        border-radius: 999px;
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 12px;
+        font-weight: 600;
+      }
+
+      /* Staggered Asymmetric 2-Column Showcase */
+      .p4-showcase {
+        padding: 96px 0;
+        border-top: 1px solid var(--line);
+      }
+      .stagger-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 48px;
+        margin-top: 48px;
+        align-items: start;
+      }
+      .stagger-col--offset {
+        margin-top: 96px;
+      }
+      .case-card {
+        display: block;
+        margin-bottom: 56px;
+        text-decoration: none;
+        color: inherit;
+      }
+      .case-card__img {
+        border-radius: 14px;
+        overflow: hidden;
+        border: 1px solid var(--line);
+        background: #eef1f6;
+      }
+      .case-card__img img {
+        width: 100%;
+        aspect-ratio: 4/3;
+        object-fit: cover;
+        transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      .case-card:hover .case-card__img img {
+        transform: scale(1.05);
+      }
+      .case-card__meta {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+        margin: 16px 0 10px;
+      }
+      .tag-pill {
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 11px;
+        padding: 4px 10px;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        color: var(--muted);
+        background: #fff;
+      }
+      .case-card h3 {
+        font-size: 26px;
+        font-weight: 600;
+        margin: 0 0 8px;
+        letter-spacing: -0.02em;
+      }
+      .case-card p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 15px;
+      }
+
+      /* Accordion */
+      .p4-accordion {
+        padding: 72px 0;
+        border-top: 1px solid var(--line);
+      }
+      .acc-item {
+        border-bottom: 1px solid var(--line);
+      }
+      .acc-trigger {
+        width: 100%;
+        background: transparent;
+        border: 0;
+        padding: 26px 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
+        text-align: left;
+        cursor: pointer;
+        font-size: clamp(1.35rem, 2.5vw, 2.1rem);
+        font-weight: 300;
+      }
+      .acc-plus {
+        width: 40px;
+        height: 40px;
+        border-radius: 999px;
+        border: 1px solid var(--line);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 20px;
+        flex-shrink: 0;
+        transition: transform 0.25s, background-color 0.2s, color 0.2s;
+      }
+      .acc-item.is-open .acc-plus {
+        transform: rotate(45deg);
+        background: var(--navy);
+        color: #fff;
+      }
+      .acc-panel {
+        display: none;
+        padding: 0 0 24px;
+        color: var(--muted);
+        max-width: 68ch;
+        font-size: 15px;
+      }
+      .acc-item.is-open .acc-panel {
+        display: block;
+      }
+
+      /* Typographic Manifesto */
+      .p4-manifesto {
+        padding: 96px 0;
+        border-top: 1px solid var(--line);
+      }
+      .manifesto-text {
+        font-size: clamp(2rem, 4.2vw, 3.8rem);
+        line-height: 1.18;
+        font-weight: 300;
+        letter-spacing: -0.02em;
+        margin: 0;
+      }
+      .inline-thumb {
+        display: inline-block;
+        width: 1.45em;
+        height: 0.95em;
+        object-fit: cover;
+        border-radius: 8px;
+        vertical-align: middle;
+        margin: 0 6px;
+        border: 1px solid var(--line);
+      }
+
+      /* Inverted Navy Closing Band */
+      .p4-dark-close {
+        background: var(--navy);
+        color: #f8fafc;
+        padding: 88px 0 40px;
+      }
+      .p4-contact-grid {
+        display: grid;
+        grid-template-columns: 0.95fr 1.05fr;
+        gap: 48px;
+        align-items: start;
+      }
+      .p4-map-wrap {
+        margin-top: 20px;
+        border-radius: 14px;
+        overflow: hidden;
+        border: 1px solid rgba(255, 255, 255, 0.18);
+      }
+      .p4-map-wrap iframe {
+        width: 100%;
+        height: 240px;
+        border: 0;
+        display: block;
+      }
+      .p4-form {
+        background: #142652;
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 16px;
+        padding: 30px;
+        display: grid;
+        gap: 14px;
+      }
+      .p4-form input,
+      .p4-form textarea {
+        width: 100%;
+        padding: 12px 14px;
+        border-radius: 8px;
+        background: #0d1b3e;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        color: #fff;
+      }
+      .p4-footer-bar {
+        margin-top: 64px;
+        padding-top: 24px;
+        border-top: 1px solid rgba(255, 255, 255, 0.16);
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        flex-wrap: wrap;
+        font-size: 13px;
+        color: #cbd5e1;
+      }
+      .p4-footer-bar a {
+        color: #fff;
+        text-decoration: none;
+        margin-left: 16px;
+      }
+
+      @media (max-width: 960px) {
+        body {
+          padding-left: 0;
+        }
+        .left-rail,
+        .sm-cursor {
+          display: none;
+        }
+        .wrap {
+          padding: 0 18px;
+        }
+        .p4-header img {
+          height: 46px;
+        }
+        .stagger-grid,
+        .p4-contact-grid {
+          grid-template-columns: 1fr;
+          gap: 24px;
+        }
+        .stagger-col--offset {
+          margin-top: 0;
+        }
+        .p4-nav {
+          display: none;
+          position: absolute;
+          top: 100%;
+          left: 0;
+          right: 0;
+          background: var(--bg);
+          flex-direction: column;
+          padding: 20px;
+          border-bottom: 1px solid var(--line);
+        }
+        .p4-nav.is-open {
+          display: flex;
+        }
+        .nav-toggle {
+          display: inline-flex;
+        }
+        .p4-header .pill-btn {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="sm-cursor" id="smCursor" aria-hidden="true"></div>
+
+    <aside class="left-rail" aria-hidden="true">
+      <span class="left-rail__tag">SAMPE FORWARDING · ALICANTE</span>
+      <div class="left-rail__track"><div class="left-rail__fill" id="railFill"></div></div>
+    </aside>
+
+    <header class="p4-header">
+      <div class="wrap p4-header__in">
+        <a href="#top">
+          <img
+            src="assets/img/logo-sampe.webp"
+            alt="Sampe Forwarding SL"
+            width="902"
+            height="263"
+          />
+        </a>
+        <nav class="p4-nav" id="mainNav" aria-label="Navegación principal">
+          <a href="#servicios" data-i18n="nav_services">Servicios</a>
+          <a href="#empresa" data-i18n="nav_about">Empresa</a>
+          <a href="#contacto" data-i18n="nav_contact">Contacto</a>
+        </nav>
+        <div class="p4-tools">
+          <div class="lang-switch lang-switch--light" role="group" aria-label="Idioma / Language">
+            <button type="button" class="lang-btn" data-lang-btn="es" aria-pressed="true">ES</button>
+            <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+            <button type="button" class="lang-btn" data-lang-btn="it" aria-pressed="false">IT</button>
+            <button type="button" class="lang-btn" data-lang-btn="fr" aria-pressed="false">FR</button>
+          </div>
+          <a href="#contacto" class="pill-btn" data-i18n="nav_cta">Cotizar envío</a>
+          <button
+            type="button"
+            class="nav-toggle"
+            id="navToggle"
+            aria-expanded="false"
+            data-i18n="nav_menu"
+          >
+            Menú
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="p4-hero">
+        <img
+          class="p4-watermark"
+          src="assets/img/logo-sampe.webp"
+          alt=""
+          aria-hidden="true"
+          width="902"
+          height="263"
+        />
+        <div class="wrap">
+          <span
+            style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--red)"
+            data-i18n="hero_eyebrow"
+          >
+            Alicante · Transitaria Internacional (+10 años)
+          </span>
+          <h1 class="p4-hero__title">
+            <span data-i18n="hero_title">Movemos su carga más allá del horizonte.</span>
+            <strong>Sampe Forwarding SL</strong>
+          </h1>
+          <div class="p4-hero__sub">
+            <p class="p4-hero__lead" data-i18n="hero_lead">
+              En Sampe Forwarding SL coordinamos importación y exportación global por mar, aire y
+              carretera, con despacho de aduanas, consolidación y seguimiento continuo desde
+              Alicante.
+            </p>
+            <div style="display: flex; gap: 12px; flex-wrap: wrap">
+              <a href="#contacto" class="pill-btn" data-i18n="cta_quote">Solicitar cotización</a>
+              <a
+                href="https://wa.me/34683499704"
+                target="_blank"
+                rel="noopener"
+                class="pill-btn pill-btn--outline"
+                data-i18n="cta_wa"
+              >
+                WhatsApp directo
+              </a>
+            </div>
+          </div>
+
+          <figure class="fullbleed-stage">
+            <img
+              id="stageImg"
+              src="assets/img/sampe-buque-dia.webp"
+              alt="Buque portacontenedores navegando en aguas del Mediterráneo a plena luz del día"
+              width="1344"
+              height="756"
+            />
+            <figcaption class="fullbleed-badge" data-i18n="hours_short">
+              LUN–JUE 08:00–17:30 · VIE 08:00–14:00
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="p4-showcase" id="servicios">
+        <div class="wrap">
+          <h2
+            style="font-size: clamp(2rem, 4vw, 3.4rem); font-weight: 300; margin: 0"
+            data-i18n="nav_services"
+          >
+            Servicios
+          </h2>
+          <div class="stagger-grid">
+            <div>
+              <a href="#contacto" class="case-card">
+                <div class="case-card__img">
+                  <img
+                    src="assets/img/sampe-contenedor.webp"
+                    alt="Contenedor marítimo de Sampe Forwarding SL en puerto"
+                    width="1152"
+                    height="864"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="case-card__meta">
+                  <span class="tag-pill">FCL / LCL</span>
+                  <span class="tag-pill" data-i18n="srv_01_tag">01 / MARÍTIMO · FCL &amp; LCL</span>
+                </div>
+                <h3 data-i18n="srv_01_title">Transporte Marítimo Global</h3>
+                <p data-i18n="srv_01_desc">
+                  Contenedor completo y grupaje con planificación portuaria optimizada en costes y
+                  tiempos de tránsito.
+                </p>
+              </a>
+
+              <a href="#contacto" class="case-card">
+                <div class="case-card__img">
+                  <img
+                    src="assets/img/sampe-camion.webp"
+                    alt="Camión rotulado de Sampe Forwarding SL en autopista mediterránea"
+                    width="1152"
+                    height="864"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="case-card__meta">
+                  <span class="tag-pill">FTL / LTL</span>
+                  <span class="tag-pill" data-i18n="srv_03_tag">03 / TERRESTRE &amp; ALMACÉN</span>
+                </div>
+                <h3 data-i18n="srv_03_title">Distribución y Consolidación</h3>
+                <p data-i18n="srv_03_desc">
+                  Flota nacional y europea (FTL/LTL), consolidación de cargas y almacenaje seguro
+                  previo al embarque.
+                </p>
+              </a>
+            </div>
+
+            <div class="stagger-col--offset" id="staggerRight">
+              <a href="#contacto" class="case-card">
+                <div class="case-card__img">
+                  <img
+                    src="assets/img/editorial-aereo.webp"
+                    alt="Avión de carga internacional en pista aeroportuaria"
+                    width="1152"
+                    height="864"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="case-card__meta">
+                  <span class="tag-pill">IATA</span>
+                  <span class="tag-pill" data-i18n="srv_02_tag">02 / AÉREO · IATA PRIORITY</span>
+                </div>
+                <h3 data-i18n="srv_02_title">Carga Aérea Urgente</h3>
+                <p data-i18n="srv_02_desc">
+                  Rutas aéreas prioritarias para mercancía crítica o de alto valor con control
+                  documental puerta a puerta.
+                </p>
+              </a>
+
+              <a href="#contacto" class="case-card">
+                <div class="case-card__img">
+                  <img
+                    src="assets/img/sampe-almacen.webp"
+                    alt="Palets y cajas etiquetadas con el logo de Sampe Forwarding SL"
+                    width="1152"
+                    height="864"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="case-card__meta">
+                  <span class="tag-pill">DUA / CUSTOMS</span>
+                  <span class="tag-pill" data-i18n="srv_04_tag">04 / ADUANAS &amp; TRACKING</span>
+                </div>
+                <h3 data-i18n="srv_04_title">Despacho Aduanero y Visibilidad</h3>
+                <p data-i18n="srv_04_desc">
+                  Gestión integral de DUA, documentación de importación/exportación y seguimiento en
+                  tiempo real.
+                </p>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="p4-accordion">
+        <div class="wrap">
+          <div class="acc-item is-open">
+            <button type="button" class="acc-trigger">
+              <span>01 · Nuestro compromiso operativo</span>
+              <span class="acc-plus">+</span>
+            </button>
+            <div class="acc-panel">
+              Servicios de transporte seguros, confiables y competitivos, adaptados a cada envío y
+              orientados a construir relaciones de confianza a largo plazo.
+            </div>
+          </div>
+          <div class="acc-item">
+            <button type="button" class="acc-trigger">
+              <span>02 · Soluciones logísticas multimodales</span>
+              <span class="acc-plus">+</span>
+            </button>
+            <div class="acc-panel">
+              Combinamos transporte marítimo, aéreo y terrestre nacional e internacional para
+              equilibrar plazos de entrega reales y costes portuarios.
+            </div>
+          </div>
+          <div class="acc-item">
+            <button type="button" class="acc-trigger">
+              <span>03 · Seguimiento continuo y despacho DUA</span>
+              <span class="acc-plus">+</span>
+            </button>
+            <div class="acc-panel">
+              Control documental completo y visibilidad en tiempo real con atención directa desde
+              nuestra oficina en Calle Belando, 26 (Alicante).
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="p4-manifesto" id="empresa">
+        <div class="wrap">
+          <p class="manifesto-text">
+            Desde Alicante
+            <img
+              class="inline-thumb"
+              src="assets/img/sampe-oficina.webp"
+              alt="Oficina en Alicante"
+              width="1152"
+              height="864"
+              loading="lazy"
+            />
+            conectamos puertos
+            <img
+              class="inline-thumb"
+              src="assets/img/sampe-terminal.webp"
+              alt="Terminal marítima de día"
+              width="1152"
+              height="864"
+              loading="lazy"
+            />
+            y rutas globales
+            <img
+              class="inline-thumb"
+              src="assets/img/stock-puerto.webp"
+              alt="Grúas portuarias"
+              width="897"
+              height="675"
+              loading="lazy"
+            />
+            con precisión.
+          </p>
+        </div>
+      </section>
+
+      <section class="p4-dark-close" id="contacto">
+        <div class="wrap">
+          <div class="p4-contact-grid">
+            <div>
+              <h2
+                style="font-size: clamp(2.2rem, 4vw, 3.4rem); font-weight: 300; margin: 0 0 18px"
+                data-i18n="contact_title"
+              >
+                Hablemos de su próximo embarque.
+              </h2>
+              <p><strong>Calle Belando, 26, Entlo. Izq., 03004 Alicante</strong></p>
+              <p>
+                <a href="tel:+34965365300" style="color: #fff">+34 965 365 300</a> ·
+                <a
+                  href="https://wa.me/34683499704"
+                  target="_blank"
+                  rel="noopener"
+                  style="color: #fca5a5"
+                >
+                  WhatsApp +34 683 499 704
+                </a>
+                ·
+                <a href="mailto:contaco@sampefw.com" style="color: #fff">contaco@sampefw.com</a>
+              </p>
+              <p style="font-size: 14px; color: #cbd5e1">
+                <strong data-i18n="hours_label">Horario de oficina</strong>:
+                <span data-i18n="hours_full">
+                  Lunes a jueves: 08:00 – 17:30 · Viernes: 08:00 – 14:00 (Sáb y Dom cerrado)
+                </span>
+              </p>
+              <div class="p4-map-wrap">
+                <iframe
+                  title="Mapa de Sampe Forwarding SL en Calle Belando 26, Alicante"
+                  src="https://maps.google.com/maps?q=Calle+Belando+26,+03004+Alicante,+Spain&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <p style="margin-top: 14px">
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Calle+Belando+26,+03004+Alicante"
+                  target="_blank"
+                  rel="noopener"
+                  class="pill-btn"
+                  style="background: #fff; color: var(--navy)"
+                  data-i18n="map_btn"
+                >
+                  Abrir en Google Maps
+                </a>
+              </p>
+            </div>
+
+            <form id="contactForm" class="p4-form" novalidate>
+              <div class="honeypot">
+                <input type="text" name="website_url" tabindex="-1" autocomplete="off" />
+              </div>
+              <label for="fName" data-i18n="form_name">Nombre y empresa *</label>
+              <input type="text" id="fName" required />
+              <label for="fEmail" data-i18n="form_email">Correo electrónico *</label>
+              <input type="email" id="fEmail" required />
+              <label for="fRoute" data-i18n="form_route">Ruta / tipo de carga</label>
+              <input type="text" id="fRoute" />
+              <label for="fMsg" data-i18n="form_msg">Detalles de la operación *</label>
+              <textarea id="fMsg" rows="4" required></textarea>
+              <label style="display: flex; gap: 8px; font-size: 13px">
+                <input type="checkbox" id="fRgpd" required />
+                <span data-i18n="form_rgpd">
+                  Acepto la Política de Privacidad para gestionar esta consulta.
+                </span>
+              </label>
+              <div id="formFeedback" class="form-feedback"></div>
+              <button
+                type="submit"
+                class="pill-btn"
+                style="background: var(--red)"
+                data-i18n="form_btn"
+              >
+                Enviar consulta
+              </button>
+            </form>
+          </div>
+
+          <footer class="p4-footer-bar">
+            <span>© 2026 Sampe Forwarding SL · CIF B70691290</span>
+            <div>
+              <a href="aviso-legal.html">Aviso Legal</a>
+              <a href="privacidad.html">Privacidad</a>
+              <a href="terminos.html">Términos</a>
+              <a href="cookies.html">Cookies</a>
+            </div>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+    <script src="assets/js/core.js" defer></script>
+    <script>
+      (function () {
+        const fill = document.getElementById("railFill");
+        const stageImg = document.getElementById("stageImg");
+        const staggerRight = document.getElementById("staggerRight");
+        let ticking = false;
+
+        window.addEventListener(
+          "scroll",
+          () => {
+            if (ticking) return;
+            requestAnimationFrame(() => {
+              const max = document.documentElement.scrollHeight - window.innerHeight;
+              if (fill && max > 0) fill.style.height = `${(window.scrollY / max) * 100}%`;
+              if (stageImg && window.scrollY < 900) {
+                stageImg.style.transform = `scale(${1 + window.scrollY * 0.00012})`;
+              }
+              if (staggerRight && window.innerWidth > 960) {
+                staggerRight.style.transform = `translate3d(0, ${Math.max(
+                  -45,
+                  -window.scrollY * 0.035
+                )}px, 0)`;
+              }
+              ticking = false;
+            });
+            ticking = true;
+          },
+          { passive: true }
+        );
+
+        document.querySelectorAll(".acc-trigger").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            btn.parentElement.classList.toggle("is-open");
+          });
+        });
+
+        const cursor = document.getElementById("smCursor");
+        const darkSection = document.getElementById("contacto");
+        if (cursor && window.matchMedia("(pointer: fine)").matches) {
+          window.addEventListener(
+            "mousemove",
+            (e) => {
+              cursor.style.opacity = "1";
+              cursor.style.left = `${e.clientX}px`;
+              cursor.style.top = `${e.clientY}px`;
+              if (darkSection) {
+                const r = darkSection.getBoundingClientRect();
+                cursor.classList.toggle("is-dark", e.clientY >= r.top);
+              }
+            },
+            { passive: true }
+          );
+
+          document.querySelectorAll(".case-card").forEach((card) => {
+            card.addEventListener("mouseenter", () => {
+              cursor.classList.add("is-card");
+              cursor.textContent = "→";
+            });
+            card.addEventListener("mouseleave", () => {
+              cursor.classList.remove("is-card");
+              cursor.textContent = "";
+            });
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>
