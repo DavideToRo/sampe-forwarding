@@ -65,7 +65,19 @@
       err_req: "Completa nombre, correo y detalles del envío.",
       err_email: "Introduce un correo electrónico válido.",
       err_rgpd: "Debes aceptar la Política de Privacidad.",
-      ok_msg: "Validado correctamente. Abriendo cliente de correo hacia santiago@sampefw.com..."
+      ok_msg: "Validado correctamente. Abriendo cliente de correo hacia santiago@sampefw.com...",
+      fab_label: "¿Hablamos?",
+      fab_form: "Pedir presupuesto",
+      faq_eyebrow: "PREGUNTAS FRECUENTES",
+      faq_title: "Dudas habituales antes de enviar.",
+      faq_q1: "¿Qué documentación necesito para importar o exportar desde España?",
+      faq_a1: "Por lo general basta con la factura comercial, el packing list (lista de contenido con pesos y bultos) y estar dado de alta con número EORI. Según el producto o país, te indicamos si hace falta certificado de origen o algún documento específico antes de embarcar.",
+      faq_q2: "¿Cuándo conviene elegir grupaje (LCL) o contenedor completo (FCL)?",
+      faq_a2: "Si envías palets sueltos o un volumen pequeño, el grupaje (LCL) te permite compartir contenedor y pagar solo por el espacio ocupado. A partir de unos 12–15 m³ o si necesitas exclusividad y mayor rapidez en destino, suele compensar un contenedor completo (FCL).",
+      faq_q3: "¿Gestionáis también el despacho de aduanas (DUA)?",
+      faq_a3: "Sí. Tramitamos los despachos de importación y exportación (DUA), revisamos la clasificación arancelaria y coordinamos la inspección si la aduana la requiere para evitar retenciones en puerto o aeropuerto.",
+      faq_q4: "¿Con cuánta antelación es recomendable pedir cotización?",
+      faq_a4: "En envíos aéreos o por carretera en Europa suele bastar con unos días de margen. Para transporte marítimo internacional recomendamos contactarnos entre 1 y 2 semanas antes de la fecha prevista de carga para asegurar espacio y tarifa."
     },
     en: {
       p1_tab: "1 · Kinetic Editorial",
@@ -129,7 +141,19 @@
       err_req: "Please fill in name, email and shipment details.",
       err_email: "Please enter a valid email address.",
       err_rgpd: "Please accept the Privacy Policy.",
-      ok_msg: "Validated! Opening your email client to santiago@sampefw.com..."
+      ok_msg: "Validated! Opening your email client to santiago@sampefw.com...",
+      fab_label: "Let's talk?",
+      fab_form: "Request a quote",
+      faq_eyebrow: "FAQ",
+      faq_title: "Common questions before shipping.",
+      faq_q1: "What documents are needed to import or export with Spain?",
+      faq_a1: "Usually a commercial invoice, packing list (weights and packages) and an EORI number are enough. Depending on the goods and destination, we advise you upfront on certificates of origin or specific permits.",
+      faq_q2: "When should I choose LCL consolidation vs. a full container (FCL)?",
+      faq_a2: "For individual pallets or smaller volumes, LCL lets you share container space and pay only for your cargo. From roughly 12–15 cbm upwards—or when speed and exclusivity matter—FCL is usually more cost-effective.",
+      faq_q3: "Do you handle customs clearance too?",
+      faq_a3: "Yes. We manage import and export customs declarations, verify tariff codes and coordinate inspections if needed so your cargo clears ports and airports smoothly.",
+      faq_q4: "How far in advance should I request a freight quote?",
+      faq_a4: "A few days are usually enough for air cargo or European road freight. For international sea freight we recommend reaching out 1–2 weeks ahead of loading to secure space and rates."
     },
     it: {
       p1_tab: "1 · Editoriale Cinetico",
@@ -193,7 +217,19 @@
       err_req: "Compila nome, email e dettagli della spedizione.",
       err_email: "Inserisci un indirizzo email valido.",
       err_rgpd: "Devi accettare la Privacy Policy prima di inviare.",
-      ok_msg: "Convalidato! Apertura del client email verso santiago@sampefw.com..."
+      ok_msg: "Convalidato! Apertura del client email verso santiago@sampefw.com...",
+      fab_label: "Parliamo?",
+      fab_form: "Richiedi preventivo",
+      faq_eyebrow: "DOMANDE FREQUENTI",
+      faq_title: "Domande comuni prima di spedire.",
+      faq_q1: "Quali documenti servono per importare o esportare con la Spagna?",
+      faq_a1: "Di norma servono fattura commerciale, packing list (pesi e colli) e codice EORI. In base a merce e paese, ti indichiamo in anticipo eventuali certificati di origine o permessi specifici.",
+      faq_q2: "Quando conviene il groupage (LCL) rispetto al container completo (FCL)?",
+      faq_a2: "Per singoli pallet o piccoli volumi, il groupage (LCL) permette di pagare solo per lo spazio occupato. Oltre i 12–15 m³ o quando serve maggiore rapidità, conviene solitamente un container completo (FCL).",
+      faq_q3: "Gestite anche lo sdoganamento?",
+      faq_a3: "Sì. Curiamo le pratiche doganali di importazione ed esportazione, verifichiamo i codici doganali e coordiniamo eventuali ispezioni per evitare blocchi in porto o aeroporto.",
+      faq_q4: "Con quanto anticipo è consigliabile chiedere un preventivo?",
+      faq_a4: "Per spedizioni aeree o stradali in Europa bastano pochi giorni. Per il trasporto marittimo internazionale consigliamo 1–2 settimane prima del carico."
     },
     fr: {
       p1_tab: "1 · Éditorial Cinétique",
@@ -257,7 +293,19 @@
       err_req: "Veuillez renseigner votre nom, e-mail et les détails de l’envoi.",
       err_email: "Veuillez saisir une adresse e-mail valide.",
       err_rgpd: "Veuillez accepter la Politique de Confidentialité.",
-      ok_msg: "Validé ! Ouverture de votre messagerie vers santiago@sampefw.com..."
+      ok_msg: "Validé ! Ouverture de votre messagerie vers santiago@sampefw.com...",
+      fab_label: "On en parle ?",
+      fab_form: "Demander un devis",
+      faq_eyebrow: "QUESTIONS FRÉQUENTES",
+      faq_title: "Questions fréquentes avant d'expédier.",
+      faq_q1: "Quels documents faut-il pour importer ou exporter avec l'Espagne ?",
+      faq_a1: "En général, une facture commerciale, une liste de colisage (poids et colis) et un numéro EORI suffisent. Selon le produit et le pays, nous vous indiquons à l'avance les certificats requis.",
+      faq_q2: "Quand choisir le groupage (LCL) ou le conteneur complet (FCL) ?",
+      faq_a2: "Pour quelques palettes ou un petit volume, le groupage (LCL) permet de ne payer que l'espace utilisé. À partir d'environ 12–15 m³ ou pour plus de rapidité, le conteneur complet (FCL) est souvent plus avantageux.",
+      faq_q3: "Prenez-vous aussi en charge le dédouanement ?",
+      faq_a3: "Oui. Nous gérons les déclarations en douane import/export, vérifions la nomenclature et coordonnons les contrôles pour éviter tout blocage au port ou à l'aéroport.",
+      faq_q4: "Combien de temps à l'avance demander un devis ?",
+      faq_a4: "Pour le fret aérien ou routier en Europe, quelques jours suffisent. Pour le fret maritime international, nous recommandons 1 à 2 semaines avant le chargement."
     }
   };
 
