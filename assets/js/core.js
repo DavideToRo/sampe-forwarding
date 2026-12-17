@@ -18,7 +18,7 @@
       hero_lead:
         "En Sampe Forwarding SL coordinamos importación y exportación global por mar, aire y carretera, con despacho de aduanas, consolidación y seguimiento continuo desde Alicante.",
       cta_quote: "Solicitar cotización",
-      cta_wa: "WhatsApp directo",
+      cta_wa: "WhatsApp",
       sec_title: "Especialidades",
       sec_intro: "Tres tipos de operación que gestionamos a menudo desde Alicante.",
       sec_1: "Exportación de calzado",
@@ -94,7 +94,7 @@
       hero_lead:
         "At Sampe Forwarding SL we orchestrate global sea, air and road import/export, including customs clearance, consolidation and real-time tracking from Alicante.",
       cta_quote: "Request a quote",
-      cta_wa: "Direct WhatsApp",
+      cta_wa: "WhatsApp",
       sec_title: "Specialities",
       sec_intro: "Three types of operation we handle often from Alicante (pages in Spanish).",
       sec_1: "Footwear exports",
@@ -170,7 +170,7 @@
       hero_lead:
         "In Sampe Forwarding SL coordiniamo importazioni ed esportazioni globali via mare, aria e strada, con sdoganamento, consolidamento e tracciamento in tempo reale da Alicante.",
       cta_quote: "Richiedi preventivo",
-      cta_wa: "WhatsApp diretto",
+      cta_wa: "WhatsApp",
       sec_title: "Specialità",
       sec_intro: "Tre tipi di operazione che gestiamo spesso da Alicante (pagine in spagnolo).",
       sec_1: "Esportazione di calzature",
@@ -246,7 +246,7 @@
       hero_lead:
         "Chez Sampe Forwarding SL, nous orchestrons vos opérations d’import-export par voie maritime, aérienne et routière, avec dédouanement, groupage et suivi en temps réel depuis Alicante.",
       cta_quote: "Demander un devis",
-      cta_wa: "WhatsApp direct",
+      cta_wa: "WhatsApp",
       sec_title: "Spécialités",
       sec_intro: "Trois types d'opérations que nous gérons souvent depuis Alicante (pages en espagnol).",
       sec_1: "Exportation de chaussures",
