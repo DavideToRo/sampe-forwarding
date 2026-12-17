@@ -30,7 +30,7 @@ a { color: inherit; }
 .main-nav a:hover { color: var(--red); }
 
 .btn {
-  display: inline-flex; align-items: center; padding: 12px 24px; border-radius: 999px;
+  display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; border-radius: 999px;
   background: var(--navy); color: #fff; text-decoration: none; font-size: 14px; font-weight: 600;
   border: 1px solid var(--navy); transition: background-color 0.2s, transform 0.2s;
 }
